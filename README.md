@@ -1,5 +1,5 @@
 <h2><b>Lyle Christine · Senior Software Developer</b></h2>
-<b>I build Java and Spring Boot services, with a focus on event-driven systems, performance, and diagnosing failures. My pinned projects cover Kafka-based checkout, job scheduling, and incident investigation.</b>
+I build Java and Spring Boot services, with a focus on event-driven systems, performance, and diagnosing failures. My pinned projects cover Kafka-based checkout, job scheduling, and incident investigation.
 <br/>
 <br>
 <div id="badges">
@@ -13,7 +13,8 @@
 </div>
 
 <!-- Languages -->
-<p><sub><h4><b>Languages</b></h4></sub></p></sub></p>
+###<p><sub><h4>Languages</h4></sub></p></sub></p>
+
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" title="Java" alt="Java" width="40" height="40" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg" title="Kotlin" alt="Kotlin" width="40" height="40" />&nbsp;&nbsp;
@@ -22,7 +23,8 @@
 </p>
 
 <!-- Frameworks and platforms -->
-<p><sub><h4><b>Frameworks &amp; Platforms</b></h4></sub></p>
+###<p><sub><h4>Frameworks &amp; Platforms</h4></sub></p>
+
 <p>
   <img src="https://images.g2crowd.com/uploads/product/image/large_detail/large_detail_9d63a0ed04b871d3dacc8647b7f0927d/spring-boot.png" title="Spring Boot" alt="Spring Boot" width="40" height="40" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" title="React" alt="React" width="40" height="40" />&nbsp;&nbsp;
@@ -31,7 +33,8 @@
 </p>
 
 <!-- Data and tooling -->
-<p><sub><h4><b>Data &amp; Tooling</b></h4></sub></p>
+###<p><sub><h4>Data &amp; Tooling</h4></sub></p>
+
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" title="PostgreSQL" alt="PostgreSQL" width="40" height="40" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" title="MongoDB" alt="MongoDB" width="40" height="40" />&nbsp;&nbsp;
