@@ -1,6 +1,17 @@
 <b>Lyle Christine · Senior Software Developer</b><br>
 I build Java and Spring Boot services, with a focus on event-driven systems, performance, and diagnosing failures. My pinned projects cover Kafka-based checkout, job scheduling, and incident investigation.
-<br>[cv.lyle.app](cv.lyle.app)
+<br>
+
+<div id="badges">
+  <a href="https://www.linkedin.com/in/lylechristine/">
+    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
+  </a>&nbsp;
+  <a href="https://cv.lyle.app">
+    <img src="https://img.shields.io/badge/cv.lyle.app-gray?style=for-the-badge&logo=sourcegraph&logoColor=yellow" alt="CV"/>
+  </a>&nbsp;
+
+</div>
+
 
 <!-- Languages -->
 <p><sub>Languages</sub></p>
