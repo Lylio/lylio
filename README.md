@@ -12,7 +12,6 @@
 
 </div>
 
-<br>
 <!-- Languages -->
 <p><sub><h3><b>Languages</b></h3></sub></p></sub></p>
 <p>
