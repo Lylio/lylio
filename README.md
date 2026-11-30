@@ -13,7 +13,7 @@ I build Java and Spring Boot services, with a focus on event-driven systems, per
 </div>
 
 <!-- Languages -->
-###<p><sub><h4>Languages</h4></sub></p></sub></p>
+### <p><sub><h4>Languages</h4></sub></p></sub></p>
 
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" title="Java" alt="Java" width="40" height="40" />&nbsp;&nbsp;
@@ -23,7 +23,7 @@ I build Java and Spring Boot services, with a focus on event-driven systems, per
 </p>
 
 <!-- Frameworks and platforms -->
-###<p><sub><h4>Frameworks &amp; Platforms</h4></sub></p>
+### <p><sub><h4>Frameworks &amp; Platforms</h4></sub></p>
 
 <p>
   <img src="https://images.g2crowd.com/uploads/product/image/large_detail/large_detail_9d63a0ed04b871d3dacc8647b7f0927d/spring-boot.png" title="Spring Boot" alt="Spring Boot" width="40" height="40" />&nbsp;&nbsp;
@@ -33,7 +33,7 @@ I build Java and Spring Boot services, with a focus on event-driven systems, per
 </p>
 
 <!-- Data and tooling -->
-###<p><sub><h4>Data &amp; Tooling</h4></sub></p>
+### <p><sub><h4>Data &amp; Tooling</h4></sub></p>
 
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" title="PostgreSQL" alt="PostgreSQL" width="40" height="40" />&nbsp;&nbsp;
