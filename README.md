@@ -12,7 +12,7 @@ I build Java and Spring Boot services, with a focus on event-driven systems, per
 
 </div>
 
-
+<br>
 <!-- Languages -->
 <p><sub>Languages</sub></p>
 <p>
