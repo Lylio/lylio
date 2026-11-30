@@ -15,7 +15,7 @@ I build Java and Spring Boot services, with a focus on event-driven systems, per
 
 <br>
 <!-- Languages -->
-<p><sub>Languages</sub></p>
+<p><sub><b>Languages</b></sub></p></sub></p>
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" title="Java" alt="Java" width="40" height="40" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg" title="Kotlin" alt="Kotlin" width="40" height="40" />&nbsp;&nbsp;
