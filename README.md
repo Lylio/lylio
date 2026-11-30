@@ -24,7 +24,7 @@ I build Java and Spring Boot services, with a focus on event-driven systems, per
 </p>
 
 <!-- Frameworks and platforms -->
-<p><sub>Frameworks &amp; platforms</sub></p>
+<p><sub><b>Frameworks &amp; platforms</b></sub></p>
 <p>
   <img src="https://images.g2crowd.com/uploads/product/image/large_detail/large_detail_9d63a0ed04b871d3dacc8647b7f0927d/spring-boot.png" title="Spring Boot" alt="Spring Boot" width="40" height="40" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" title="React" alt="React" width="40" height="40" />&nbsp;&nbsp;
@@ -33,7 +33,7 @@ I build Java and Spring Boot services, with a focus on event-driven systems, per
 </p>
 
 <!-- Data and tooling -->
-<p><sub>Data &amp; tooling</sub></p>
+<p><sub><b>Data &amp; Tooling</b></sub></p>
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" title="PostgreSQL" alt="PostgreSQL" width="40" height="40" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" title="MongoDB" alt="MongoDB" width="40" height="40" />&nbsp;&nbsp;
