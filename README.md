@@ -49,13 +49,3 @@ I build Java and Spring Boot services, with a focus on event-driven systems, per
 
 <br />
 <br />
-
-<div id="badges">
-  <a href="https://www.linkedin.com/in/lylechristine/">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
-  </a>&nbsp;
-  <a href="https://cv.lyle.app">
-    <img src="https://img.shields.io/badge/cv.lyle.app-gray?style=for-the-badge&logo=sourcegraph&logoColor=yellow" alt="CV"/>
-  </a>&nbsp;
-
-</div>
