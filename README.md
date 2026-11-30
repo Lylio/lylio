@@ -1,5 +1,5 @@
 <h2><b>Lyle Christine · Senior Software Developer</b></h2><br/>
-I build Java and Spring Boot services, with a focus on event-driven systems, performance, and diagnosing failures. My pinned projects cover Kafka-based checkout, job scheduling, and incident investigation.
+<b>I build Java and Spring Boot services, with a focus on event-driven systems, performance, and diagnosing failures. My pinned projects cover Kafka-based checkout, job scheduling, and incident investigation.</b>
 <br/>
 <br>
 <div id="badges">
