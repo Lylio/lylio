@@ -50,7 +50,6 @@ I build Java and Spring Boot services, with a focus on event-driven systems, per
 </p>
 
 <br />
-<br />
 
 ### Featured Project
 
