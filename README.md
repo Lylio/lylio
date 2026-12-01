@@ -53,4 +53,4 @@ Compare order and payment CSVs, flag missing records, duplicate references,
 and amount mismatches, and export the results for review. Run the built-in
 sample to see the full workflow.
 
-![Blue dot](https://img.shields.io/badge/%E2%97%8F-3572A5?style=flat-square&labelColor=3572A5&color=3572A5) Python
+<img src="assets/python-dot.svg" width="12" height="12" alt="" /> Python
