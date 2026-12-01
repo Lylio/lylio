@@ -53,4 +53,4 @@ Compare order and payment CSVs, flag missing records, duplicate references,
 and amount mismatches, and export the results for review. Run the built-in
 sample to see the full workflow.
 
-<img src="assets/python-dot.svg" width="12" height="12" alt="" /> Python
+<img src="https://raw.githubusercontent.com/Lylio/lylio/main/assets/python-dot.svg?v=2" width="12" height="12" alt="" /> Python
