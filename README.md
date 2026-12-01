@@ -49,7 +49,6 @@ I build Java and Spring Boot services, with a focus on event-driven systems, per
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" title="Linux" alt="Linux" width="40" height="40" />
 </p>
 
-<br />
 
 ### Featured Project
 
