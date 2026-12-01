@@ -51,3 +51,11 @@ I build Java and Spring Boot services, with a focus on event-driven systems, per
 
 <br />
 <br />
+
+### Featured Project
+
+[**Reconcile · Python Data Quality & Reconciliation Workbench**](https://github.com/Lylio/data-quality-workbench)
+
+Compare order and payment CSVs, flag missing records, duplicate references,
+and amount mismatches, and export the results for review. Run the built-in
+sample to see the full workflow.
