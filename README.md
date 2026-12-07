@@ -45,12 +45,22 @@ I build Java and Spring Boot services, with a focus on event-driven systems, per
 </p>
 
 
-### Featured Project
+### Featured Projects
 
 [**Reconcile · Python Data Quality & Reconciliation Workbench**](https://github.com/Lylio/data-quality-workbench)
 
 Compare order and payment CSVs, flag missing records, duplicate references,
 and amount mismatches, and export the results for review. Run the built-in
 sample to see the full workflow.
+
+<img src="https://raw.githubusercontent.com/Lylio/lylio/main/assets/python-dot.svg?v=2" width="12" height="12" alt="" /> Python
+
+[**AI Incident Investigation Workbench**](https://github.com/Lylio/incident-workbench)
+
+Investigate failures across Java microservices using log timelines and
+evidence-linked AI hypotheses. Inspect the original log lines, review each
+hypothesis, and export the investigation.
+
+Java 21 · Spring Boot · Spring AI · PostgreSQL · React
 
 <img src="https://raw.githubusercontent.com/Lylio/lylio/main/assets/python-dot.svg?v=2" width="12" height="12" alt="" /> Python
