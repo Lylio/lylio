@@ -53,7 +53,7 @@ Compare order and payment CSVs, flag missing records, duplicate references,
 and amount mismatches, and export the results for review. Run the built-in
 sample to see the full workflow.
 
-<img src="https://raw.githubusercontent.com/Lylio/lylio/main/assets/python-dot.svg?v=2" width="12" height="12" alt="" /> Python
+<img src="https://raw.githubusercontent.com/Lylio/lylio/main/assets/python-dot.svg?v=2" width="12" height="12" alt="" />&nbsp; Python
 
 [**AI Incident Investigation Workbench**](https://github.com/Lylio/incident-workbench)
 
@@ -63,4 +63,10 @@ hypothesis, and export the investigation.
 
 Java 21 · Spring Boot · Spring AI · PostgreSQL · React
 
-<img src="https://raw.githubusercontent.com/Lylio/lylio/main/assets/python-dot.svg?v=2" width="12" height="12" alt="" /> Python
+<img src="https://raw.githubusercontent.com/Lylio/lylio/main/assets/python-dot.svg?v=2" width="12" height="12" alt="" />&nbsp; Python
+
+[**NGINX Learning Lab **](https://github.com/Lylio/nginx-learning-lab)
+
+NGINX (pronounced Engine-X) is software that typically sits between the outside world and your application. It receives incoming web requests and decides how to handle them and where to send them.
+
+Java 21 · Spring Boot · NGINX · DOcker-Compose ·  Maven ·  JavaScript ·  JUnit
