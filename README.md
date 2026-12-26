@@ -69,4 +69,9 @@ Java 21 · Spring Boot · Spring AI · PostgreSQL · React
 
 NGINX (pronounced Engine-X) is software that typically sits between the outside world and your application. It receives incoming web requests and decides how to handle them and where to send them.
 
-Java 21 · Spring Boot · NGINX · DOcker-Compose ·  Maven ·  JavaScript ·  JUnit
+Java 21 · Spring Boot · NGINX · Docker-Compose ·  Maven ·  JavaScript ·  JUnit
+
+<img src="https://raw.githubusercontent.com/Lylio/lylio/main/assets/java-dot.svg" width="12" height="12" alt="" />&nbsp; Java &nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/Lylio/lylio/main/assets/nginx-dot.svg" width="12" height="12" alt="" />&nbsp; NGINX &nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/Lylio/lylio/main/assets/docker-dot.svg" width="12" height="12" alt="" />&nbsp; Docker &nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/Lylio/lylio/main/assets/javascript-dot.svg" width="12" height="12" alt="" />&nbsp; JavaScript
