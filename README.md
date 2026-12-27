@@ -53,7 +53,11 @@ Compare order and payment CSVs, flag missing records, duplicate references,
 and amount mismatches, and export the results for review. Run the built-in
 sample to see the full workflow.
 
-<img src="https://raw.githubusercontent.com/Lylio/lylio/main/assets/python-dot.svg?v=2" width="12" height="12" alt="" />&nbsp; Python
+<img src="https://raw.githubusercontent.com/Lylio/lylio/main/assets/python-dot.svg" width="12" height="12" alt="" />&nbsp; Python &nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/Lylio/lylio/main/assets/fastapi-dot.svg" width="12" height="12" alt="" />&nbsp; FastAPI &nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/Lylio/lylio/main/assets/sqlite-dot.svg" width="12" height="12" alt="" />&nbsp; SQLite &nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/Lylio/lylio/main/assets/javascript-dot.svg" width="12" height="12" alt="" />&nbsp; JavaScript &nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/Lylio/lylio/main/assets/docker-dot.svg" width="12" height="12" alt="" />&nbsp; Docker
 
 [**AI Incident Investigation Workbench**](https://github.com/Lylio/incident-workbench)
 
@@ -63,7 +67,12 @@ hypothesis, and export the investigation.
 
 Java 21 · Spring Boot · Spring AI · PostgreSQL · React
 
-<img src="https://raw.githubusercontent.com/Lylio/lylio/main/assets/python-dot.svg?v=2" width="12" height="12" alt="" />&nbsp; Python
+<img src="https://raw.githubusercontent.com/Lylio/lylio/main/assets/java-dot.svg" width="12" height="12" alt="" />&nbsp; Java &nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/Lylio/lylio/main/assets/spring-boot-dot.svg" width="12" height="12" alt="" />&nbsp; Spring Boot &nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/Lylio/lylio/main/assets/spring-boot-dot.svg" width="12" height="12" alt="" />&nbsp; Spring AI &nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/Lylio/lylio/main/assets/postgresql-dot.svg" width="12" height="12" alt="" />&nbsp; PostgreSQL &nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/Lylio/lylio/main/assets/react-dot.svg" width="12" height="12" alt="" />&nbsp; React &nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/Lylio/lylio/main/assets/docker-dot.svg" width="12" height="12" alt="" />&nbsp; Docker
 
 [**NGINX Learning Lab**](https://github.com/Lylio/nginx-learning-lab)
 
