@@ -47,6 +47,18 @@ I build Java and Spring Boot services, with a focus on event-driven systems, per
 
 ### Featured Projects
 
+[**PortScope · Discover TCP/UDP ports, identify processes, monitor live system activity and safely terminate local services.**](https://github.com/Lylio/portscope)
+
+A developer infrastructure workbench for real-time port monitoring, safe process management and network socket inspection.
+
+![Python](https://img.shields.io/badge/●-Python-3572A5?style=flat-square&labelColor=transparent)
+![FastAPI](https://img.shields.io/badge/●-FastAPI-009688?style=flat-square&labelColor=transparent)
+![React](https://img.shields.io/badge/●-React-61DAFB?style=flat-square&labelColor=transparent)
+![TypeScript](https://img.shields.io/badge/●-TypeScript-3178C6?style=flat-square&labelColor=transparent)
+![SQLite](https://img.shields.io/badge/●-SQLite-003B57?style=flat-square&labelColor=transparent)
+![WebSockets](https://img.shields.io/badge/●-WebSockets-14B8A6?style=flat-square&labelColor=transparent)
+
+
 [**Reconcile · Python Data Quality & Reconciliation Workbench**](https://github.com/Lylio/data-quality-workbench)
 
 Compare order and payment CSVs, flag missing records, duplicate references,
