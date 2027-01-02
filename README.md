@@ -47,16 +47,17 @@ I build Java and Spring Boot services, with a focus on event-driven systems, per
 
 ### Featured Projects
 
-[**PortScope · Discover TCP/UDP ports, identify processes, monitor live system activity and safely terminate local services.**](https://github.com/Lylio/portscope)
+[**PortScope · Local developer port and process management workbench**](https://github.com/Lylio/portscope)
 
 A developer infrastructure workbench for real-time port monitoring, safe process management and network socket inspection.
 
-![Python](https://img.shields.io/badge/●-Python-3572A5?style=flat-square&labelColor=transparent)
-![FastAPI](https://img.shields.io/badge/●-FastAPI-009688?style=flat-square&labelColor=transparent)
-![React](https://img.shields.io/badge/●-React-61DAFB?style=flat-square&labelColor=transparent)
-![TypeScript](https://img.shields.io/badge/●-TypeScript-3178C6?style=flat-square&labelColor=transparent)
-![SQLite](https://img.shields.io/badge/●-SQLite-003B57?style=flat-square&labelColor=transparent)
-![WebSockets](https://img.shields.io/badge/●-WebSockets-14B8A6?style=flat-square&labelColor=transparent)
+<img src="https://raw.githubusercontent.com/Lylio/lylio/main/assets/python-dot.svg" width="12" height="12" alt="" />&nbsp; Python &nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/Lylio/lylio/main/assets/fastapi-dot.svg" width="12" height="12" alt="" />&nbsp; FastAPI &nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/Lylio/lylio/main/assets/typescript-dot.svg" width="12" height="12" alt="" />&nbsp; TypeScript &nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/Lylio/lylio/main/assets/react-dot.svg" width="12" height="12" alt="" />&nbsp; React &nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/Lylio/lylio/main/assets/sqlite-dot.svg" width="12" height="12" alt="" />&nbsp; SQLite &nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/Lylio/lylio/main/assets/websocket-dot.svg" width="12" height="12" alt="" />&nbsp; WebSocket &nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/Lylio/lylio/main/assets/linux-dot.svg" width="12" height="12" alt="" />&nbsp; Linux
 
 
 [**Reconcile · Python Data Quality & Reconciliation Workbench**](https://github.com/Lylio/data-quality-workbench)
