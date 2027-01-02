@@ -61,7 +61,7 @@ A developer infrastructure workbench for real-time port monitoring, safe process
 <img src="https://raw.githubusercontent.com/Lylio/lylio/main/assets/websocket-dot.svg" width="12" height="12" alt="" />&nbsp; WebSocket &nbsp;&nbsp;
 <img src="https://raw.githubusercontent.com/Lylio/lylio/main/assets/linux-dot.svg" width="12" height="12" alt="" />&nbsp; Linux
 
-
+<br>
 [**Reconcile · Python Data Quality & Reconciliation Workbench**](https://github.com/Lylio/data-quality-workbench)
 
 Compare order and payment CSVs, flag missing records, duplicate references,
@@ -74,6 +74,7 @@ sample to see the full workflow.
 <img src="https://raw.githubusercontent.com/Lylio/lylio/main/assets/javascript-dot.svg" width="12" height="12" alt="" />&nbsp; JavaScript &nbsp;&nbsp;
 <img src="https://raw.githubusercontent.com/Lylio/lylio/main/assets/docker-dot.svg" width="12" height="12" alt="" />&nbsp; Docker
 
+<br>
 [**AI Incident Investigation Workbench**](https://github.com/Lylio/incident-workbench)
 
 Investigate failures across Java microservices using log timelines and
@@ -89,6 +90,7 @@ Java 21 · Spring Boot · Spring AI · PostgreSQL · React
 <img src="https://raw.githubusercontent.com/Lylio/lylio/main/assets/react-dot.svg" width="12" height="12" alt="" />&nbsp; React &nbsp;&nbsp;
 <img src="https://raw.githubusercontent.com/Lylio/lylio/main/assets/docker-dot.svg" width="12" height="12" alt="" />&nbsp; Docker
 
+<br>
 [**NGINX Learning Lab**](https://github.com/Lylio/nginx-learning-lab)
 
 NGINX (pronounced Engine-X) is software that typically sits between the outside world and your application. It receives incoming web requests and decides how to handle them and where to send them.
